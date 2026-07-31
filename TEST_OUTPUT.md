@@ -1,6 +1,4 @@
-# TEST_OUTPUT.md
-
-# Test Execution Output
+## Test Execution Output
 
 Command executed:
 
