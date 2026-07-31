@@ -1,6 +1,4 @@
-# AI_USAGE.md
-
-# AI Usage Report
+## AI Usage Report
 
 ## AI Tool(s) Used
 
