@@ -2,6 +2,10 @@
 
 A Django REST API that recommends the most suitable shipping box for an order based on product dimensions, weight, box capacity, and cost.
 
+## GitHub Repository Link
+
+https://github.com/Aadithnidi/Box-Selection-System
+
 ---
 
 ## Project Overview
